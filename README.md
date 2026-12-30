@@ -164,4 +164,4 @@ Referensi paper dan dokumentasi teknis tambahan akan dicantumkan seiring perkemb
 
 ## 12. Acknowledgements
 
-Proyek ini dikembangkan sebagai bagian dari tugas besar Open Recruitment Asisten Laboratorium di Telkom University.
+Proyek ini dikembangkan sebagai bagian dari tugas besar Open Recruitment Asisten Lab Intelligent System & Machine Learning (i-SMILE). 
